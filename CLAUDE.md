@@ -972,7 +972,7 @@ locally. It runs by double-clicking `index.html` or hosting it statically
 - User-entered HTML is always `esc()`-aped before insertion.
 - **Versioning** (`APP_VERSION`, shown in the footer; cache-busting is via headers,
   so the string is just a visible deploy marker): scheme is **v2.x** — bump the
-  minor on each release (currently at **v2.62**). Claude suggests the next number on
+  minor on each release (currently at **v2.63**). Claude suggests the next number on
   each deploy; Chi decides. **Push only to the personal `zcsstar` GitHub** (never the
   work account), the same way as the sibling personal repos: git's github.com credential
   helper is gh, which serves only the ACTIVE gh account (the work one by default), so wrap

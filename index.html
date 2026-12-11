@@ -861,11 +861,11 @@ const YEAR_MAPS={
   howard:{subject:'Mathematics',exam:'rangitoto',title:'Maths year map',years:['Year 8 · 2026','Year 9 · 2027'],asOf:'Nov 2026',
     lanes:[
       {id:'num',en:'Number',zh:'数与运算',alt:['Number','Fractions & decimals'],nodes:[
-        {id:'n_pow',en:'Powers, roots & prime factors',zh:'乘方开方、质因数',year:0,status:'ok',topics:['Number & integers'],kw:'power|indic|index|root|√|prime|factor|hcf|lcm|squared|cubed|exponent'},
+        {id:'n_pow',en:'Powers, roots & prime factors',zh:'乘方开方、质因数',year:0,status:'secure',book:true,topics:['Number & integers'],kw:'power|indic|index|root|√|prime|factor|hcf|lcm|squared|cubed|exponent'},
         {id:'n_fd',en:'Fractions & decimals: × ÷',zh:'分数小数乘除',year:0,status:'ok',topics:['Fractions, decimals & percentages'],kw:'fraction|decimal|frac|\\d\\s*/\\s*\\d'},
         {id:'n_pr',en:'Percentages, ratio & budgets',zh:'百分数、比、预算',year:0,status:'ok',topics:['Fractions, decimals & percentages','Ratio, rate & proportion'],kw:'percent|%|ratio|budget|share|proportion'},
         {id:'n_rate',en:'% change, rates, GST, interest',zh:'百分比变化、GST、单利',year:1,status:'next',topics:['Fractions, decimals & percentages','Ratio, rate & proportion'],kw:'increase|decrease|gst|interest|per hour|km/h|rate|discount'},
-        {id:'n_sci',en:'Scientific notation; negative powers',zh:'科学计数法、负指数',year:1,status:'next',topics:['Number & integers'],kw:'scientific notation|standard form|[×x]\\s*10|10\\s*\\^|negative (power|index|exponent)'}]},
+        {id:'n_sci',en:'Scientific notation; negative powers',zh:'科学计数法、负指数',year:1,status:'next',book:true,topics:['Number & integers'],kw:'scientific notation|standard form|[×x]\\s*10|10\\s*\\^|negative (power|index|exponent)'}]},
       {id:'alg',en:'Algebra',zh:'代数',alt:['Algebra'],nodes:[
         {id:'a_exp',en:'Expand, factorise & simplify',zh:'展开、因式分解、化简',year:0,status:'secure',topics:['Patterns & early algebra'],kw:'expand|factori|simplif|like terms|bracket'},
         {id:'a_eq',en:'Equations, inequalities, rearranging',zh:'方程、不等式、换主项',year:0,status:'secure',topics:['Patterns & early algebra','Linear relationships & graphs'],kw:'solve|equation|inequalit|rearrang|subject of'},
@@ -5548,7 +5548,7 @@ async function startApp(){
 }
 // Versioning: v1.x — bump the minor (v1.1, v1.2, …) each release; reserve a major
 // bump (v2.0) for a big feature release. (Claude suggests the number; Chi decides.)
-const APP_VERSION='v2.62';
+const APP_VERSION='v2.63';
 (async function boot(){
   try{$('#footYear').textContent=new Date().getFullYear();$('#footVer').textContent=APP_VERSION;}catch(e){}
   try{await openDB();}catch(e){console.warn('IndexedDB unavailable',e);}
